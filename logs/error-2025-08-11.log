@@ -1,0 +1,69 @@
+[2025-08-11 01:28:23] ERROR: [account/balance] Erro ao buscar saldo {
+  "error": "Request failed with status code 404",
+  "stack": "AxiosError: Request failed with status code 404\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:128:22"
+}
+[2025-08-11 01:55:34] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 1000,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:55:34] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 02:39:02] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 762,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 02:39:02] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 03:00:29] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:01:30] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:02:28] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:03:35] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:03:44] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:04:30] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:19:32] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:20:31] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:23:28] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:25:25] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:27:48] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:29:24] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:44:14] ERROR: Erro ao consultar ordem: 
+[2025-08-11 03:45:41] ERROR: Erro ao consultar ordem: 
+[2025-08-11 03:50:06] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:08:08] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:12] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:12] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:31:00] ERROR: Erro ao consultar ordem: 

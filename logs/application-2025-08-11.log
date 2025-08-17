@@ -1,0 +1,4257 @@
+[2025-08-11 01:19:56] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:20:57] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:20:58] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 814
+}
+[2025-08-11 01:21:00] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:21:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 01:21:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 01:23:30] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:23:43] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:23:48] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:24:09] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:24:21] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:24:48] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:24:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 11
+}
+[2025-08-11 01:24:49] INFO: Perfil carregado com sucesso {
+  "responseTime": 1003
+}
+[2025-08-11 01:25:25] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:25:25] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:25:25] INFO: Perfil carregado com sucesso {
+  "responseTime": 741
+}
+[2025-08-11 01:25:28] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:25:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:25:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:25:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:25:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 10
+}
+[2025-08-11 01:25:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 776
+}
+[2025-08-11 01:25:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:25:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:25:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 260
+}
+[2025-08-11 01:25:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:25:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:25:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 264
+}
+[2025-08-11 01:26:00] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:26:01] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:01] INFO: Perfil carregado com sucesso {
+  "responseTime": 945
+}
+[2025-08-11 01:26:01] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:01] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:26:09] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:09] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:26:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 744
+}
+[2025-08-11 01:26:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 750
+}
+[2025-08-11 01:26:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:26:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 262
+}
+[2025-08-11 01:26:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:26:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:26:17] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 01:26:17] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:26:17] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:26:44] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:44] INFO: Perfil carregado com sucesso {
+  "responseTime": 757
+}
+[2025-08-11 01:26:44] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:26:45] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:26:45] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 265
+}
+[2025-08-11 01:26:45] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 265
+}
+[2025-08-11 01:26:45] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:45] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Perfil carregado com sucesso {
+  "responseTime": 281
+}
+[2025-08-11 01:26:46] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:46] INFO: Perfil carregado com sucesso {
+  "responseTime": 261
+}
+[2025-08-11 01:26:46] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:46] INFO: Perfil carregado com sucesso {
+  "responseTime": 266
+}
+[2025-08-11 01:26:46] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:46] INFO: Perfil carregado com sucesso {
+  "responseTime": 265
+}
+[2025-08-11 01:26:46] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:26:47] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 262
+}
+[2025-08-11 01:26:47] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:26:47] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:26:47] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:47] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:26:48] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 269
+}
+[2025-08-11 01:26:48] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-11 01:26:48] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:26:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-11 01:26:49] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:26:49] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:49] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:26:49] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:26:49] INFO: Perfil carregado com sucesso {
+  "responseTime": 263
+}
+[2025-08-11 01:27:39] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 01:27:42] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:27:57] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:27:58] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 869
+}
+[2025-08-11 01:28:00] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:28:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 8
+}
+[2025-08-11 01:28:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 261
+}
+[2025-08-11 01:28:23] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:28:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:28:23] ERROR: [account/balance] Erro ao buscar saldo {
+  "error": "Request failed with status code 404",
+  "stack": "AxiosError: Request failed with status code 404\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:128:22"
+}
+[2025-08-11 01:28:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 737
+}
+[2025-08-11 01:28:37] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:28:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:28:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 01:28:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:28:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 798
+}
+[2025-08-11 01:28:43] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:28:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:29:40] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:29:58] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:30:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:30:26] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:30:26] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 01:30:26] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:30:27] INFO: Perfil carregado com sucesso {
+  "responseTime": 994
+}
+[2025-08-11 01:30:27] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:30:27] INFO: Perfil carregado com sucesso {
+  "responseTime": 275
+}
+[2025-08-11 01:32:57] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:32:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:32:58] INFO: Perfil carregado com sucesso {
+  "responseTime": 745
+}
+[2025-08-11 01:35:30] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:35:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 9
+}
+[2025-08-11 01:35:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 830
+}
+[2025-08-11 01:35:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:35:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 11
+}
+[2025-08-11 01:35:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 266
+}
+[2025-08-11 01:36:06] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:06] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:36:07] INFO: Perfil carregado com sucesso {
+  "responseTime": 766
+}
+[2025-08-11 01:36:27] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 22
+}
+[2025-08-11 01:36:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 764
+}
+[2025-08-11 01:36:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 789
+}
+[2025-08-11 01:36:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:36:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 13
+}
+[2025-08-11 01:36:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-11 01:36:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 261
+}
+[2025-08-11 01:36:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:36:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 01:36:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:36:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:36:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 264
+}
+[2025-08-11 01:36:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 01:36:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-11 01:36:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:36:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:36:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:36:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:36:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-11 01:36:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:36:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:38:40] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 01:38:44] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:38:49] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:38:50] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 846
+}
+[2025-08-11 01:38:52] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:38:52] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 01:38:52] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:38:57] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:38:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:38:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:28] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:39:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 734
+}
+[2025-08-11 01:39:28] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:39:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:39:29] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:39:29] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:39:29] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:39:30] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:39:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:39:30] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:39:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:39:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:39:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:39:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:32] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:39:32] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:39:33] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:33] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:39:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 01:39:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 264
+}
+[2025-08-11 01:39:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:39:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 1
+}
+[2025-08-11 01:39:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:39:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 260
+}
+[2025-08-11 01:39:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 266
+}
+[2025-08-11 01:39:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 263
+}
+[2025-08-11 01:39:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:39:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:39:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 1
+}
+[2025-08-11 01:39:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:39:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:39:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 1
+}
+[2025-08-11 01:39:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 263
+}
+[2025-08-11 01:39:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 1
+}
+[2025-08-11 01:39:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:39:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:39:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:39:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:39:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 01:41:34] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 01:41:37] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:41:50] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:41:51] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 843
+}
+[2025-08-11 01:41:53] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:41:53] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 11
+}
+[2025-08-11 01:41:53] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:42:24] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:24] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 11
+}
+[2025-08-11 01:42:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 735
+}
+[2025-08-11 01:42:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:42:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 736
+}
+[2025-08-11 01:42:51] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:51] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:42:52] INFO: Perfil carregado com sucesso {
+  "responseTime": 789
+}
+[2025-08-11 01:42:52] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:52] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:42:52] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 01:42:53] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:53] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:42:53] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:42:55] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:42:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:42:55] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 01:43:02] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:02] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:43:02] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:02] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:43:02] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:03] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:43:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 755
+}
+[2025-08-11 01:43:03] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:43:03] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:43:03] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 01:43:04] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 271
+}
+[2025-08-11 01:43:12] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:43:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:43:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 735
+}
+[2025-08-11 01:43:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:43:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:43:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 266
+}
+[2025-08-11 01:43:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:43:14] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:44:17] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:44:17] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:44:18] INFO: Perfil carregado com sucesso {
+  "responseTime": 824
+}
+[2025-08-11 01:50:41] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:50:41] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:50:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 798
+}
+[2025-08-11 01:51:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:51:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 746
+}
+[2025-08-11 01:51:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:51:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 1
+}
+[2025-08-11 01:51:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 11
+}
+[2025-08-11 01:51:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 754
+}
+[2025-08-11 01:51:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 322
+}
+[2025-08-11 01:51:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 01:51:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 01:51:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:51:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 310
+}
+[2025-08-11 01:51:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 308
+}
+[2025-08-11 01:51:41] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 01:51:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:51:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 270
+}
+[2025-08-11 01:51:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 01:51:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:51:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:51:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 257
+}
+[2025-08-11 01:52:25] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 01:55:29] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:55:33] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:55:34] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 1000,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:55:34] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:55:44] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:55:44] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 795
+}
+[2025-08-11 01:55:46] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:55:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 8
+}
+[2025-08-11 01:55:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 01:57:49] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:57:49] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:57:49] INFO: Perfil carregado com sucesso {
+  "responseTime": 839
+}
+[2025-08-11 01:57:55] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:57:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 01:57:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 743
+}
+[2025-08-11 01:58:07] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:58:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:58:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 740
+}
+[2025-08-11 01:58:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:58:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:58:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 731
+}
+[2025-08-11 01:58:19] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:58:19] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:58:19] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 01:59:14] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:59:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:59:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 831
+}
+[2025-08-11 01:59:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:59:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 01:59:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 263
+}
+[2025-08-11 01:59:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:59:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 6
+}
+[2025-08-11 01:59:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 741
+}
+[2025-08-11 01:59:44] DEBUG: Buscando perfil do usuário 
+[2025-08-11 01:59:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 01:59:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 766
+}
+[2025-08-11 02:00:09] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:00:09] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 9
+}
+[2025-08-11 02:00:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 741
+}
+[2025-08-11 02:00:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:00:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 02:00:17] INFO: Perfil carregado com sucesso {
+  "responseTime": 953
+}
+[2025-08-11 02:01:08] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:08] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4
+}
+[2025-08-11 02:01:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 746
+}
+[2025-08-11 02:01:12] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 23
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:01:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:01:12] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:01:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:01:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:01:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 248
+}
+[2025-08-11 02:01:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 258
+}
+[2025-08-11 02:01:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 02:01:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:01:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:14] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:01:14] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:14] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 02:01:14] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:14] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 02:01:14] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:14] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:01:14] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:01:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 02:01:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:01:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 02:01:28] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 02:01:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 956
+}
+[2025-08-11 02:01:53] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:53] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 7
+}
+[2025-08-11 02:01:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 732
+}
+[2025-08-11 02:01:56] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:01:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:01:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 255
+}
+[2025-08-11 02:02:00] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:02:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:02:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:02:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:02:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:02:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:02:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 02:03:02] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 02:03:04] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:03:06] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:06] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 17
+}
+[2025-08-11 02:03:06] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 14
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Perfil carregado com sucesso {
+  "responseTime": 837
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:07] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 02:03:07] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:03:08] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 02:03:08] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 262
+}
+[2025-08-11 02:03:08] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 263
+}
+[2025-08-11 02:03:08] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:03:09] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 02:03:09] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 02:03:09] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:03:10] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 02:03:10] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 264
+}
+[2025-08-11 02:03:10] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:03:10] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 252
+}
+[2025-08-11 02:03:11] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 02:03:11] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 254
+}
+[2025-08-11 02:03:11] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 251
+}
+[2025-08-11 02:03:11] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 249
+}
+[2025-08-11 02:03:12] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 250
+}
+[2025-08-11 02:03:12] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 275
+}
+[2025-08-11 02:03:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 5
+}
+[2025-08-11 02:03:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 256
+}
+[2025-08-11 02:03:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:15] INFO: Perfil carregado com sucesso {
+  "responseTime": 261
+}
+[2025-08-11 02:03:15] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:15] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 02:03:16] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3
+}
+[2025-08-11 02:03:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 253
+}
+[2025-08-11 02:03:42] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 02:13:21] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:13:21] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:13:22] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 737
+}
+[2025-08-11 02:13:24] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:13:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}
+[2025-08-11 02:13:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4678
+}
+[2025-08-11 02:14:54] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:14:54] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 143
+}
+[2025-08-11 02:14:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 677
+}
+[2025-08-11 02:15:54] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:16:12] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:16:20] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:16:23] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:16:40] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:16:41] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:17:42] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:17:54] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 183
+}
+[2025-08-11 02:17:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 02:17:55] INFO: Perfil carregado com sucesso {
+  "responseTime": 754
+}
+[2025-08-11 02:17:55] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 85
+}
+[2025-08-11 02:17:55] INFO: Perfil carregado com sucesso {
+  "responseTime": 228
+}
+[2025-08-11 02:17:55] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 02:17:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}
+[2025-08-11 02:17:56] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 225
+}
+[2025-08-11 02:17:56] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 02:17:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}
+[2025-08-11 02:17:56] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 79
+}
+[2025-08-11 02:17:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 224
+}
+[2025-08-11 02:17:57] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 02:17:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 224
+}
+[2025-08-11 02:17:57] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 02:17:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 224
+}
+[2025-08-11 02:17:58] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 02:17:58] INFO: Perfil carregado com sucesso {
+  "responseTime": 233
+}
+[2025-08-11 02:17:58] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:17:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 02:17:58] INFO: Perfil carregado com sucesso {
+  "responseTime": 225
+}
+[2025-08-11 02:18:10] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:18:11] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 640
+}
+[2025-08-11 02:18:13] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:18:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 115
+}
+[2025-08-11 02:18:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 221
+}
+[2025-08-11 02:18:24] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:18:24] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 141
+}
+[2025-08-11 02:18:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 633
+}
+[2025-08-11 02:19:47] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:20:30] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 141
+}
+[2025-08-11 02:20:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 78
+}
+[2025-08-11 02:20:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 717
+}
+[2025-08-11 02:20:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 02:20:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 218
+}
+[2025-08-11 02:20:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 226
+}
+[2025-08-11 02:20:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 02:20:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 216
+}
+[2025-08-11 02:20:31] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 02:20:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 217
+}
+[2025-08-11 02:20:32] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 02:20:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 222
+}
+[2025-08-11 02:20:32] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 02:20:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:32] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 02:20:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 214
+}
+[2025-08-11 02:20:33] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 02:20:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:33] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 02:20:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 217
+}
+[2025-08-11 02:20:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 70
+}
+[2025-08-11 02:20:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 218
+}
+[2025-08-11 02:20:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 02:20:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 218
+}
+[2025-08-11 02:20:34] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 71
+}
+[2025-08-11 02:20:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 221
+}
+[2025-08-11 02:20:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 02:20:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 225
+}
+[2025-08-11 02:20:35] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 02:20:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 02:20:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}
+[2025-08-11 02:20:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 02:20:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 221
+}
+[2025-08-11 02:20:36] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 02:20:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 216
+}
+[2025-08-11 02:20:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 02:20:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 224
+}
+[2025-08-11 02:20:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 02:20:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 217
+}
+[2025-08-11 02:20:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 02:20:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}
+[2025-08-11 02:20:38] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 02:20:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 230
+}
+[2025-08-11 02:20:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 02:20:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 227
+}
+[2025-08-11 02:20:39] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 02:20:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 229
+}
+[2025-08-11 02:20:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 02:20:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 02:20:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:40] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:40] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 02:20:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 221
+}
+[2025-08-11 02:20:41] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:41] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 71
+}
+[2025-08-11 02:20:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 224
+}
+[2025-08-11 02:20:41] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:41] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 72
+}
+[2025-08-11 02:20:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 02:20:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 228
+}
+[2025-08-11 02:20:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 02:20:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 216
+}
+[2025-08-11 02:20:42] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 70
+}
+[2025-08-11 02:20:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 214
+}
+[2025-08-11 02:20:43] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 02:20:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 215
+}
+[2025-08-11 02:20:43] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:20:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 218
+}
+[2025-08-11 02:24:31] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 02:24:33] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:24:34] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:24:35] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 790
+}
+[2025-08-11 02:24:37] DEBUG: Buscando perfil do usuário 
+[2025-08-11 02:24:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 140
+}
+[2025-08-11 02:24:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 231
+}
+[2025-08-11 02:39:01] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:39:02] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 762,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 02:39:02] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 02:39:05] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:39:05] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 222
+}
+[2025-08-11 02:39:50] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:40:34] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:40:35] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 903
+}
+[2025-08-11 02:41:11] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:41:12] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 635
+}
+[2025-08-11 02:42:55] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:42:56] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 1229
+}
+[2025-08-11 02:42:58] WARN: Rota não encontrada {
+  "path": "/api/sdk/start",
+  "method": "POST"
+}
+[2025-08-11 02:43:37] WARN: Rota não encontrada {
+  "path": "/api/start",
+  "method": "POST"
+}
+[2025-08-11 02:44:05] WARN: Rota não encontrada {
+  "path": "/game",
+  "method": "POST"
+}
+[2025-08-11 02:45:08] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 168
+}
+[2025-08-11 02:45:08] WARN: Rota não encontrada {
+  "path": "/api/account/balance",
+  "method": "POST"
+}
+[2025-08-11 02:45:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 113
+}
+[2025-08-11 02:45:53] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 122
+}
+[2025-08-11 02:46:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 133
+}
+[2025-08-11 02:46:13] WARN: Rota não encontrada {
+  "path": "/api/order/history",
+  "method": "GET"
+}
+[2025-08-11 02:48:13] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:48:21] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:49:29] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:50:30] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:51:29] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:51:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:51:41] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:52:03] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 02:52:05] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:52:18] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 02:52:18] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 905
+}
+[2025-08-11 02:52:21] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 162
+}
+[2025-08-11 02:52:21] WARN: Rota não encontrada {
+  "path": "/api/order/history",
+  "method": "GET"
+}
+[2025-08-11 02:54:19] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:54:31] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:55:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:55:44] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:56:33] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:56:47] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:56:53] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:57:17] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 02:57:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:00:29] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:01:18] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:01:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:01:25] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:01:26] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:01:30] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:01:47] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:02:09] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:02:13] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:02:26] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:02:28] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:173:22"
+}
+[2025-08-11 03:02:37] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:02:41] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:03:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:03:32] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:03:35] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:03:40] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:03:44] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:04:01] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:04:12] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:04:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:04:30] ERROR: [order/history] Erro ao buscar histórico de ordens {
+  "error": "Request failed with status code 400",
+  "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\user.js:172:22"
+}
+[2025-08-11 03:04:48] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:05:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:05:29] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:06:04] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 122
+}
+[2025-08-11 03:06:04] WARN: Rota não encontrada {
+  "path": "/api/order/history",
+  "method": "GET"
+}
+[2025-08-11 03:06:08] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 03:07:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 121
+}
+[2025-08-11 03:08:20] WARN: Rota não encontrada {
+  "path": "/api/trade/digital/buy",
+  "method": "POST"
+}
+[2025-08-11 03:08:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 119
+}
+[2025-08-11 03:10:16] WARN: Rota não encontrada {
+  "path": "/api/trade/digital/buy",
+  "method": "POST"
+}
+[2025-08-11 03:12:04] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:12:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:12:41] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:13:25] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:13:44] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:15:16] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:15:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 4232
+}
+[2025-08-11 03:15:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 146
+}
+[2025-08-11 03:15:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 03:15:51] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 03:15:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 74
+}
+[2025-08-11 03:16:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:16:07] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:16:09] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:16:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 169
+}
+[2025-08-11 03:17:46] WARN: Rota não encontrada {
+  "path": "/api/order/op",
+  "method": "POST"
+}
+[2025-08-11 03:18:15] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:19:21] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:19:25] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 196
+}
+[2025-08-11 03:19:32] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:20:23] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:20:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 215
+}
+[2025-08-11 03:20:31] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:23:28] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:25:25] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:26:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 114
+}
+[2025-08-11 03:27:48] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:29:24] ERROR: Erro ao enviar operação: 
+[2025-08-11 03:31:59] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:32:03] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:32:06] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:32:08] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:32:17] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 173
+}
+[2025-08-11 03:34:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 146
+}
+[2025-08-11 03:34:39] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:34:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 03:34:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 03:35:47] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:37:16] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:37:28] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:38:01] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:38:34] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:38:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:38:42] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:39:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 167
+}
+[2025-08-11 03:39:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 118
+}
+[2025-08-11 03:39:25] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 102
+}
+[2025-08-11 03:39:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 113
+}
+[2025-08-11 03:40:05] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 147
+}
+[2025-08-11 03:40:12] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 135
+}
+[2025-08-11 03:40:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 109
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 72
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 72
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 127
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 84
+}
+[2025-08-11 03:40:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 03:41:29] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 03:41:30] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 192
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 119
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 103
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 03:41:32] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 110
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 48
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 126
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 81
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 47
+}
+[2025-08-11 03:41:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 03:42:11] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 03:42:18] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 152
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 217
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 122
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 107
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 80
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 126
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 03:42:35] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:42:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 71
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 74
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 03:42:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 03:42:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 48
+}
+[2025-08-11 03:42:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 03:42:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 03:42:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 03:43:02] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 03:43:03] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:43:07] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 03:43:08] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 748
+}
+[2025-08-11 03:43:10] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 03:43:49] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 123
+}
+[2025-08-11 03:43:51] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 03:43:54] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 03:43:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 03:44:14] ERROR: Erro ao consultar ordem: 
+[2025-08-11 03:45:41] ERROR: Erro ao consultar ordem: 
+[2025-08-11 03:46:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 03:46:59] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:49:13] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:49:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 153
+}
+[2025-08-11 03:50:06] ERROR: Erro ao consultar ordem: 
+[2025-08-11 03:51:12] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:51:25] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 03:53:38] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 120
+}
+[2025-08-11 03:53:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 130
+}
+[2025-08-11 03:53:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 106
+}
+[2025-08-11 03:53:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 133
+}
+[2025-08-11 03:53:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 124
+}
+[2025-08-11 03:54:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 97
+}
+[2025-08-11 03:54:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 121
+}
+[2025-08-11 03:54:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 107
+}
+[2025-08-11 03:54:00] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 118
+}
+[2025-08-11 03:56:24] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 03:56:26] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 1265
+}
+[2025-08-11 03:56:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 127
+}
+[2025-08-11 03:57:22] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 159
+}
+[2025-08-11 04:00:23] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 120
+}
+[2025-08-11 04:00:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 133
+}
+[2025-08-11 04:00:31] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:00:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 111
+}
+[2025-08-11 04:00:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 106
+}
+[2025-08-11 04:00:57] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 111
+}
+[2025-08-11 04:02:25] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:02:27] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 218
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 176
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 123
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 116
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 91
+}
+[2025-08-11 04:02:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:03:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 117
+}
+[2025-08-11 04:04:06] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 102
+}
+[2025-08-11 04:04:41] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 117
+}
+[2025-08-11 04:04:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:04:44] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 04:06:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 114
+}
+[2025-08-11 04:08:08] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:10:21] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 133
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 113
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 113
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:10:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:11:49] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:11:50] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:11:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 166
+}
+[2025-08-11 04:11:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 116
+}
+[2025-08-11 04:11:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:11:55] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 150
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 93
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 82
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:11:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 126
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 102
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 92
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 111
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 72
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:12:30] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 04:12:37] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:12:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 141
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 137
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 124
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 133
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 70
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 73
+}
+[2025-08-11 04:12:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 78
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:12:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:13:38] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:13:39] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 211
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 148
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 142
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 82
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 106
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:13:48] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 71
+}
+[2025-08-11 04:14:02] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:14:29] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 147
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 193
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 156
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 150
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 130
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 80
+}
+[2025-08-11 04:14:29] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 117
+}
+[2025-08-11 04:16:12] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:12] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:13] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 3061
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2351
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 2289
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 68
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 78
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 80
+}
+[2025-08-11 04:16:16] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:16:23] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:16:32] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:16:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 155
+}
+[2025-08-11 04:20:52] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 137
+}
+[2025-08-11 04:21:56] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 111
+}
+[2025-08-11 04:23:33] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 111
+}
+[2025-08-11 04:27:31] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:27:42] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:28:13] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 127
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 131
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 106
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 139
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 81
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 74
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 79
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 74
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 85
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 104
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 69
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:28:14] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:28:21] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:28:22] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 179
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 120
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 112
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 134
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 62
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 115
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 67
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 65
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 43
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 44
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 76
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:28:27] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 46
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 52
+}
+[2025-08-11 04:28:28] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 57
+}
+[2025-08-11 04:28:32] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:28:33] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 160
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 119
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 142
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 114
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 106
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 64
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 49
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 70
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 79
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 82
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 48
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 75
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 47
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:28:36] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 66
+}
+[2025-08-11 04:28:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 60
+}
+[2025-08-11 04:28:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 04:28:53] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:28:54] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 180
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 121
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 115
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 121
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 116
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 70
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 58
+}
+[2025-08-11 04:28:58] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 128
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 50
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 55
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 63
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 47
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 54
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 79
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 47
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 51
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 47
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 61
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 45
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 53
+}
+[2025-08-11 04:28:59] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 74
+}
+[2025-08-11 04:29:25] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-11 04:29:26] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 04:29:33] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 04:29:35] INFO: Login realizado com sucesso {
+  "identifier": "ucarinus@gmail.com",
+  "responseTime": 1228
+}
+[2025-08-11 04:29:37] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 145
+}
+[2025-08-11 04:30:34] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 122
+}
+[2025-08-11 04:30:42] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 92
+}
+[2025-08-11 04:30:43] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 56
+}
+[2025-08-11 04:30:46] INFO: Game login iniciado com sucesso {
+  "email": "ucarinus@gmail.com",
+  "responseTime": 59
+}
+[2025-08-11 04:31:00] ERROR: Erro ao consultar ordem: 
+[2025-08-11 04:32:58] INFO: SIGINT recebido. Encerrando servidor... 

@@ -1,0 +1,95 @@
+[2025-08-11 01:52:38] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}
+[2025-08-11 01:53:38] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:53:39] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 852,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:53:39] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:53:54] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:53:55] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 742,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:53:55] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:54:06] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:54:07] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 744,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:54:07] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:54:09] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:54:10] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 251,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:54:10] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:54:32] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:54:33] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 730,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:54:33] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:54:34] DEBUG: Tentativa de login {
+  "identifier": "ucarinus@gmail.com"
+}
+[2025-08-11 01:54:34] ERROR: Erro no proxy de login {
+  "error": "Request failed with status code 401",
+  "responseTime": 244,
+  "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:2090:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3207:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:27:22"
+}
+[2025-08-11 01:54:34] ERROR: Erro da API de login {
+  "status": 401,
+  "data": {
+    "code": "invalid_credentials",
+    "message": "You entered the wrong credentials. Please ensure that your login/password is correct."
+  }
+}
+[2025-08-11 01:55:07] INFO: SIGINT recebido. Encerrando servidor... 

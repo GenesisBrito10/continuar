@@ -1,0 +1,97 @@
+[2025-08-08 08:51:59] INFO: 🚀 Servidor proxy rodando na porta 3000 {
+  "environment": "development",
+  "nodeVersion": "v24.2.0"
+}
+[2025-08-08 08:52:29] DEBUG: Tentativa de login {
+  "identifier": "testetestandotuca@gmail.com"
+}
+[2025-08-08 08:52:30] INFO: Login realizado com sucesso {
+  "identifier": "testetestandotuca@gmail.com",
+  "responseTime": 860
+}
+[2025-08-08 08:52:32] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:52:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 239
+}
+[2025-08-08 08:55:22] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:55:23] INFO: Perfil carregado com sucesso {
+  "responseTime": 759
+}
+[2025-08-08 08:55:23] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:55:23] INFO: Perfil carregado com sucesso {
+  "responseTime": 233
+}
+[2025-08-08 08:55:26] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:55:26] INFO: Perfil carregado com sucesso {
+  "responseTime": 259
+}
+[2025-08-08 08:57:23] DEBUG: Tentativa de registro {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-08 08:57:24] INFO: Registro realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 794,
+  "application_id": "não especificado"
+}
+[2025-08-08 08:57:30] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-08 08:57:30] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 705
+}
+[2025-08-08 08:57:33] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:57:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 247
+}
+[2025-08-08 08:57:40] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-08 08:57:41] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 723
+}
+[2025-08-08 08:57:43] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:57:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 241
+}
+[2025-08-08 08:57:48] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:57:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 278
+}
+[2025-08-08 08:58:23] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:58:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 706
+}
+[2025-08-08 08:58:35] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:58:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 729
+}
+[2025-08-08 08:58:48] DEBUG: Buscando perfil do usuário 
+[2025-08-08 08:58:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 879
+}
+[2025-08-08 09:09:53] INFO: SIGINT recebido. Encerrando servidor... 
+[2025-08-08 09:09:53] INFO: 🚀 Servidor proxy rodando na porta 3000 {
+  "environment": "development",
+  "nodeVersion": "v24.2.0"
+}
+[2025-08-08 09:10:14] DEBUG: Tentativa de registro {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-08 09:10:15] DEBUG: Headers da requisição: {
+  "sentHeaders": {
+    "accept": "application/json",
+    "accept-language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "content-type": "application/json",
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-site"
+  }
+}
+[2025-08-08 09:10:15] INFO: Registro realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 895,
+  "application_id": "não especificado"
+}
+[2025-08-08 09:11:18] INFO: SIGINT recebido. Encerrando servidor... 

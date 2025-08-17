@@ -1,0 +1,4 @@
+[2025-08-16 23:50:48] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v22.17.1"
+}

@@ -1,0 +1,906 @@
+[2025-08-09 18:10:07] INFO: 🚀 Servidor proxy rodando na porta 3009 {
+  "environment": "development",
+  "nodeVersion": "v24.2.0"
+}
+[2025-08-09 18:11:00] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:11:08] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 7792
+}
+[2025-08-09 18:11:10] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:11:10] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:16:17] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:16:19] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 1610
+}
+[2025-08-09 18:16:32] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:16:32] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 583
+}
+[2025-08-09 18:19:24] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:19:26] INFO: Perfil carregado com sucesso {
+  "responseTime": 1623
+}
+[2025-08-09 18:19:31] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:19:31] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 207
+}
+[2025-08-09 18:19:33] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:19:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:19:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:19:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:19:44] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:19:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:19:50] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:19:50] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 581
+}
+[2025-08-09 18:19:53] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:19:53] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:20:46] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:20:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 1644
+}
+[2025-08-09 18:20:59] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:21:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 582
+}
+[2025-08-09 18:21:00] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:21:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:21:43] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:21:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:22:11] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:22:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 1653
+}
+[2025-08-09 18:22:13] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:22:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:23:12] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:23:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 580
+}
+[2025-08-09 18:24:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:44] INFO: Perfil carregado com sucesso {
+  "responseTime": 1673
+}
+[2025-08-09 18:24:54] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 578
+}
+[2025-08-09 18:24:54] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:24:54] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:55] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:24:55] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:55] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:24:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:24:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:24:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:24:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:24:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:24:57] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:24:57] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 357
+}
+[2025-08-09 18:24:57] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:24:57] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:25:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:25:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 583
+}
+[2025-08-09 18:25:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:25:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:25:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:25:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 232
+}
+[2025-08-09 18:25:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:25:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:26:26] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:26:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 1651
+}
+[2025-08-09 18:28:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:28:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 1608
+}
+[2025-08-09 18:29:02] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:02] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:29:02] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:29:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:29:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:29:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:29:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:29:03] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:29:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:29:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:29:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:29:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:29:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:05] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:29:05] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:05] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:29:05] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:05] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:29:09] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:29:09] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 216
+}
+[2025-08-09 18:29:11] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:29:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:31:07] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:31:08] INFO: Perfil carregado com sucesso {
+  "responseTime": 1624
+}
+[2025-08-09 18:33:23] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:33:25] INFO: Perfil carregado com sucesso {
+  "responseTime": 1641
+}
+[2025-08-09 18:33:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:33:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:33:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:33:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:33:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:33:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 212
+}
+[2025-08-09 18:35:43] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:35:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 1678
+}
+[2025-08-09 18:35:57] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:35:58] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:37:26] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 1630
+}
+[2025-08-09 18:37:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:37:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 214
+}
+[2025-08-09 18:37:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:28] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:28] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 207
+}
+[2025-08-09 18:37:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:37:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:37:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:37:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 208
+}
+[2025-08-09 18:37:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:37:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:37:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:30] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:37:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:37:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 208
+}
+[2025-08-09 18:37:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:37:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:37:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:37:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:37:33] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:37:33] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:37:33] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:37:33] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:37:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:37:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:35] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:37:35] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:37:35] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:35] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:35] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:35] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:37:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 228
+}
+[2025-08-09 18:37:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:37:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:36] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:37:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:37:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:37:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 211
+}
+[2025-08-09 18:37:38] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:38] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:37:38] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:37:38] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:38] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:37:38] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:37:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:37:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 242
+}
+[2025-08-09 18:37:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:37:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 203
+}
+[2025-08-09 18:37:40] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 221
+}
+[2025-08-09 18:37:40] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:37:40] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 214
+}
+[2025-08-09 18:37:40] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:37:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:37:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:37:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:41] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:37:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:37:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 207
+}
+[2025-08-09 18:37:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:37:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:37:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:37:43] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:37:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:41:51] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:41:52] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 1641
+}
+[2025-08-09 18:41:54] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:41:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 206
+}
+[2025-08-09 18:42:24] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:42:24] INFO: Perfil carregado com sucesso {
+  "responseTime": 571
+}
+[2025-08-09 18:42:35] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:42:35] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 582
+}
+[2025-08-09 18:42:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:42:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 196
+}
+[2025-08-09 18:42:47] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:42:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 594
+}
+[2025-08-09 18:43:02] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:43:03] INFO: Perfil carregado com sucesso {
+  "responseTime": 580
+}
+[2025-08-09 18:43:10] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:43:11] INFO: Perfil carregado com sucesso {
+  "responseTime": 1628
+}
+[2025-08-09 18:43:11] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:43:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:43:12] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:43:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:43:12] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:43:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 212
+}
+[2025-08-09 18:44:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:44:39] INFO: Perfil carregado com sucesso {
+  "responseTime": 1635
+}
+[2025-08-09 18:44:41] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:44:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 217
+}
+[2025-08-09 18:44:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:44:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:44:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:44:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 208
+}
+[2025-08-09 18:44:53] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:44:54] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 586
+}
+[2025-08-09 18:44:56] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:44:56] INFO: Perfil carregado com sucesso {
+  "responseTime": 381
+}
+[2025-08-09 18:45:12] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:45:12] INFO: Perfil carregado com sucesso {
+  "responseTime": 596
+}
+[2025-08-09 18:45:16] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:45:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:45:47] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:45:47] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 582
+}
+[2025-08-09 18:45:49] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:45:50] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:45:54] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:45:54] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:46:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:46:33] INFO: Perfil carregado com sucesso {
+  "responseTime": 1669
+}
+[2025-08-09 18:46:59] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:47:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 637
+}
+[2025-08-09 18:47:32] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:47:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 573
+}
+[2025-08-09 18:47:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:47:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:47:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:47:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:47:41] DEBUG: Tentativa de login {
+  "identifier": "trgergre5@gmail.com"
+}
+[2025-08-09 18:47:41] INFO: Login realizado com sucesso {
+  "identifier": "trgergre5@gmail.com",
+  "responseTime": 585
+}
+[2025-08-09 18:47:43] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:47:43] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:48:21] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:48:22] INFO: Perfil carregado com sucesso {
+  "responseTime": 1620
+}
+[2025-08-09 18:48:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:48:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 1028
+}
+[2025-08-09 18:48:51] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:48:51] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:49:01] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:49:02] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 580
+}
+[2025-08-09 18:49:04] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:49:04] INFO: Perfil carregado com sucesso {
+  "responseTime": 202
+}
+[2025-08-09 18:49:18] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:49:19] INFO: Perfil carregado com sucesso {
+  "responseTime": 570
+}
+[2025-08-09 18:50:15] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:50:16] INFO: Perfil carregado com sucesso {
+  "responseTime": 1645
+}
+[2025-08-09 18:50:17] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:50:18] INFO: Perfil carregado com sucesso {
+  "responseTime": 207
+}
+[2025-08-09 18:50:46] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:50:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 594
+}
+[2025-08-09 18:51:06] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:51:07] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 831
+}
+[2025-08-09 18:51:09] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:09] INFO: Perfil carregado com sucesso {
+  "responseTime": 210
+}
+[2025-08-09 18:51:25] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:26] INFO: Perfil carregado com sucesso {
+  "responseTime": 580
+}
+[2025-08-09 18:51:29] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:29] INFO: Perfil carregado com sucesso {
+  "responseTime": 208
+}
+[2025-08-09 18:51:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:51:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:32] INFO: Perfil carregado com sucesso {
+  "responseTime": 197
+}
+[2025-08-09 18:51:38] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:51:40] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 1613
+}
+[2025-08-09 18:51:42] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:51:42] INFO: Perfil carregado com sucesso {
+  "responseTime": 234
+}
+[2025-08-09 18:52:12] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:52:13] INFO: Perfil carregado com sucesso {
+  "responseTime": 822
+}
+[2025-08-09 18:52:34] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:52:34] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 582
+}
+[2025-08-09 18:52:36] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:52:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 613
+}
+[2025-08-09 18:52:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:52:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 205
+}
+[2025-08-09 18:53:17] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:53:19] INFO: Perfil carregado com sucesso {
+  "responseTime": 1621
+}
+[2025-08-09 18:53:29] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:53:29] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 582
+}
+[2025-08-09 18:53:31] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:53:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:53:50] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:53:50] INFO: Perfil carregado com sucesso {
+  "responseTime": 599
+}
+[2025-08-09 18:53:50] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:53:51] INFO: Perfil carregado com sucesso {
+  "responseTime": 207
+}
+[2025-08-09 18:53:59] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:54:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 576
+}
+[2025-08-09 18:54:00] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:54:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 214
+}
+[2025-08-09 18:54:16] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:54:16] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 579
+}
+[2025-08-09 18:54:18] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:54:18] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:54:18] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:54:19] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:55:22] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:55:25] INFO: Perfil carregado com sucesso {
+  "responseTime": 2689
+}
+[2025-08-09 18:55:27] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:55:27] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:55:39] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:55:40] INFO: Perfil carregado com sucesso {
+  "responseTime": 581
+}
+[2025-08-09 18:56:30] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:56:31] INFO: Perfil carregado com sucesso {
+  "responseTime": 591
+}
+[2025-08-09 18:56:34] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:56:34] INFO: Perfil carregado com sucesso {
+  "responseTime": 204
+}
+[2025-08-09 18:56:37] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:56:37] INFO: Perfil carregado com sucesso {
+  "responseTime": 198
+}
+[2025-08-09 18:57:44] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:45] INFO: Perfil carregado com sucesso {
+  "responseTime": 1606
+}
+[2025-08-09 18:57:47] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 209
+}
+[2025-08-09 18:57:47] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 200
+}
+[2025-08-09 18:57:47] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:47] INFO: Perfil carregado com sucesso {
+  "responseTime": 212
+}
+[2025-08-09 18:57:47] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 209
+}
+[2025-08-09 18:57:48] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 213
+}
+[2025-08-09 18:57:48] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:57:48] INFO: Perfil carregado com sucesso {
+  "responseTime": 643
+}
+[2025-08-09 18:57:57] DEBUG: Tentativa de login {
+  "identifier": "rewtejfw3@gmail.com"
+}
+[2025-08-09 18:57:57] INFO: Login realizado com sucesso {
+  "identifier": "rewtejfw3@gmail.com",
+  "responseTime": 581
+}
+[2025-08-09 18:57:59] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:58:00] INFO: Perfil carregado com sucesso {
+  "responseTime": 201
+}
+[2025-08-09 18:58:01] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:58:02] INFO: Perfil carregado com sucesso {
+  "responseTime": 199
+}
+[2025-08-09 18:58:05] DEBUG: Buscando perfil do usuário 
+[2025-08-09 18:58:05] INFO: Perfil carregado com sucesso {
+  "responseTime": 223
+}

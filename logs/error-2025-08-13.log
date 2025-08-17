@@ -1,0 +1,60 @@
+[2025-08-13 22:06:47] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10014,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:42] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10071,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:42] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10014,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:43] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10008,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:43] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10009,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:44] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10004,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:07:44] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10006,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:08:20] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10006,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 22:30:15] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10015,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 23:57:04] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10059,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 23:57:39] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10045,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
+[2025-08-13 23:58:35] ERROR: Erro ao iniciar game login {
+  "error": "timeout of 10000ms exceeded",
+  "responseTime": 10065,
+  "stack": "AxiosError: timeout of 10000ms exceeded\n    at RedirectableRequest.handleRequestTimeout (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:3265:16)\n    at RedirectableRequest.emit (node:events:518:28)\n    at Timeout.<anonymous> (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\follow-redirects\\index.js:221:12)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)\n    at Axios.request (C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\node_modules\\axios\\dist\\node\\axios.cjs:4317:41)\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at listOnTimeout (node:internal/timers:549:9)\n    at process.processTimers (node:internal/timers:523:7)\n    at async C:\\Users\\Gênesis\\Downloads\\eagle\\Eagle Copy\\server\\src\\routes\\auth.js:259:22"
+}
